@@ -1,0 +1,2 @@
+# jurdan
+Jurnal Ramadhan Smeksaplos
